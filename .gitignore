@@ -1,2 +1,4 @@
-config.bat
 node_modules
+
+# editor tasks were how the init worm ran on folder open
+.vscode/
